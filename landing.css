@@ -1,0 +1,50 @@
+/* Style sheet for the landing page */
+
+body {
+  background-color: #f4f1ea;
+  color: #333333;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 40px;
+}
+
+h1 {
+  color: #2e5e4e;
+  font-size: 40px;
+  margin-bottom: 0;
+}
+
+h2 {
+  color: #2e5e4e;
+  font-size: 24px;
+  margin: 0 0 8px 0;
+}
+
+p {
+  font-size: 16px;
+}
+
+hr {
+  border: 1px solid #2e5e4e;
+}
+
+a {
+  color: #b5562b;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.project {
+  background-color: white;
+  border-left: 6px solid #2e5e4e;
+  padding: 16px 20px;
+  margin: 20px 0;
+  max-width: 600px;
+}
+
+.soon {
+  color: #999999;
+  font-style: italic;
+}
