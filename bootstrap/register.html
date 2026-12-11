@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>My Website</h1>
+
+    <div class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="coolart.html">CoolArt</a></li>
+        <li><a href="poem.html">Poem</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </div>
+
+    <hr>
+
+    <h2>Register</h2>
+    <p>Sign up to get updates about my website please!</p>
+
+    <form action="thanks.html" method="GET">
+
+      <label for="fname">First name:</label><br>
+      <input type="text" id="fname" name="fname"><br><br>
+
+      <label for="lname">Last name:</label><br>
+      <input type="text" id="lname" name="lname"><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email"><br><br>
+
+      <label for="hobby">What Hobby is Coolest:</label><br>
+      <select id="hobby" name="hobby">
+        <option value="dnd">Dungeons and Dragons</option>
+        <option value="hiking">Hiking</option>
+        <option value="space">Space</option>
+      </select><br><br>
+
+      <p>How did you find my website?</p>
+      <input type="radio" id="friend" name="found" value="friend">
+      <label for="friend">A friend</label><br>
+      <input type="radio" id="class" name="found" value="class">
+      <label for="class">Class</label><br>
+      <input type="radio" id="other" name="found" value="other">
+      <label for="other">Other</label><br><br>
+
+      <input type="checkbox" id="updates" name="updates" value="yes">
+      <label for="updates">Email me when I add new pages</label><br><br>
+
+      <label for="comments">Comments:</label><br>
+      <textarea id="comments" name="comments" rows="4" cols="40"></textarea><br><br>
+
+      <input type="submit" value="Register">
+      <input type="reset" value="Clear">
+
+    </form>
+  </body>
+</html>
