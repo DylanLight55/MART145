@@ -1,0 +1,188 @@
+/* ==========================================
+   Portfolio style sheet - Dylan Williams
+   ========================================== */
+
+/* ---------- Page basics ---------- */
+
+body {
+  background-color: #14161c;
+  color: #e6e6e6;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  color: #ffffff;
+}
+
+a {
+  color: #ff8c3a;
+}
+
+a:hover {
+  color: #ffb27a;
+}
+
+/* Keeps page content from stretching too wide */
+.content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 30px 50px 30px;
+}
+
+/* ---------- Header ---------- */
+
+.header {
+  background-color: #0c0d11;
+  border-bottom: 3px solid #ff8c3a;
+  padding: 20px 30px 0 30px;
+}
+
+.site-name {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 0 0 10px 0;
+}
+
+.site-name span {
+  color: #ff8c3a;
+}
+
+/* ---------- Dropdown navigation (NEW this semester) ---------- */
+
+/* The bar that holds the menu */
+.nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main menu items sit side by side */
+.nav > ul > li {
+  display: inline-block;
+  position: relative;
+}
+
+/* Main menu links */
+.nav a {
+  display: block;
+  color: #e6e6e6;
+  padding: 12px 18px;
+  text-decoration: none;
+}
+
+.nav a:hover,
+.nav a:focus {
+  background-color: #ff8c3a;
+  color: #14161c;
+}
+
+/* The dropdown list is hidden until you hover over Projects */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 210px;
+  background-color: #0c0d11;
+  border: 1px solid #ff8c3a;
+  z-index: 10;
+}
+
+/* Show the dropdown on hover, or when a link inside it has keyboard focus */
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+  display: block;
+}
+
+/* ---------- Home page ---------- */
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #b8b8b8;
+}
+
+/* Big orange button */
+.button {
+  display: inline-block;
+  background-color: #ff8c3a;
+  color: #14161c;
+  font-weight: bold;
+  padding: 12px 26px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.button:hover {
+  background-color: #ffb27a;
+  color: #14161c;
+}
+
+/* ---------- Project cards ---------- */
+
+.card {
+  background-color: #1f222b;
+  border-left: 5px solid #ff8c3a;
+  border-radius: 6px;
+  padding: 10px 25px 20px 25px;
+  margin: 25px 0;
+}
+
+.card h2 {
+  margin-bottom: 5px;
+}
+
+/* Little "NEW" label */
+.new {
+  background-color: #ff8c3a;
+  color: #14161c;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 4px;
+  vertical-align: middle;
+}
+
+/* ---------- Imagery gallery ---------- */
+
+.gallery figure {
+  display: inline-block;
+  vertical-align: top;
+  margin: 10px;
+}
+
+.gallery img {
+  border: 2px solid #ff8c3a;
+  border-radius: 4px;
+}
+
+figcaption {
+  color: #b8b8b8;
+  font-size: 14px;
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  text-align: center;
+  color: #777777;
+  font-size: 14px;
+  border-top: 1px solid #2a2d36;
+  padding: 20px;
+}
